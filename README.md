@@ -4,14 +4,16 @@ Turn three equal-size PNG layers into a three-second looping GIF. The same camer
 
 ## Run the lighthouse scene
 
-Install Pillow in your Python environment and render the bundled layers in back-to-front order.
+![A lighthouse postcard looping as nearby grasses sweep past the distant cliffs](docs/lighthouse-preview.gif)
+
+From the repository root, install Pillow and render the bundled layers in back-to-front order.
 
 ```powershell
 python -m pip install -r requirements.txt
-python parallax.py assets/background.png assets/midground.png assets/foreground.png
+python parallax.py assets/background.png assets/midground.png assets/foreground.png --output postcard.gif
 ```
 
-Open `postcard.gif` in a desktop GIF viewer. Watch the grasses sweep past the lighthouse while the distant cliffs barely move. Use `--output path/to/file.gif` to choose a different destination.
+The command writes `postcard.gif`, a 640 × 400 GIF with 60 frames and a three-second loop. Open it in a desktop GIF viewer and watch the grasses sweep past the lighthouse while the distant cliffs barely move.
 
 ## Use your own layers
 
